@@ -1,0 +1,11 @@
+# Notes
+- Use with https://backend.textverified.com/app/admin/target-pattern-threshold/manage/Update/TargetIcon AKA update a given target to point to the URL that files on this repo map to
+- General pattern is https://raw.githubusercontent.com/Westbold/ico-lib/master/src/{file_name}.png
+- Nginx rules map the file to https://www.textverified.com/ico/{trgt_trgtIdHere}/icon
+
+# Logo Rules
+- png format
+- 180x180 pixels is preferred size
+- background should be transparent/no background
+- rounded corners
+- square icon is best
